@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.2.10-test",
-  "downloadUrl": "https://github.com/AmitNaik2/SecureFind-Updates/releases/download/v0.2.10-test/SecureFind-0.2.10-test.apk",
-  "releaseNotes": "SecureFind development build v0.2.10-test (code 21). Automated development update release.",
+  "versionCode": 22,
+  "versionName": "0.2.11-test",
+  "downloadUrl": "https://github.com/AmitNaik2/SecureFind-Updates/releases/download/v0.2.11-test/SecureFind-0.2.11-test.apk",
+  "releaseNotes": "SecureFind development build v0.2.11-test (code 22). Automated development update release.",
   "mandatory": false
 }
